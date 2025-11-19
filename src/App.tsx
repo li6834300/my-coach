@@ -38,7 +38,7 @@ function App() {
 
       if (intent.type === 'unknown') {
         setErrorMessage(
-          'I didn\'t understand that. Please say "Hey Coach" followed by your request.'
+          'I didn\'t understand that. Please say "Hey Buddy" followed by your request.'
         );
         setStatus('error');
         setTimeout(() => {
@@ -161,7 +161,7 @@ function App() {
                     <div>
                       <div className="font-semibold mb-1">Guide Mode</div>
                       <div className="text-xs text-gray-600">
-                        Say: "Hey Coach, find a viewpoint nearby"
+                        Say: "Hey Buddy, find a viewpoint nearby"
                       </div>
                     </div>
                   </div>
@@ -171,7 +171,7 @@ function App() {
                     <div>
                       <div className="font-semibold mb-1">Buddy Mode</div>
                       <div className="text-xs text-gray-600">
-                        Say: "Hey Coach, I have an idea for..."
+                        Say: "Hey Buddy, I have an idea for..."
                       </div>
                     </div>
                   </div>

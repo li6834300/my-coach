@@ -7,6 +7,24 @@ import { BuddyIdea } from '../types';
 export const fakeBuddyResponse = (transcript: string): BuddyIdea => {
   const normalized = transcript.toLowerCase();
 
+  // Special handling for "next project" idea
+  if (normalized.includes('next project') || (normalized.includes('project') && normalized.includes('idea'))) {
+    return {
+      id: generateId(),
+      title: 'Next Project Idea',
+      bullets: [
+        'Start by defining the core problem you want to solve',
+        'Research existing solutions and identify gaps in the market',
+        'Choose technology stack based on project requirements and your expertise',
+        'Create a minimal viable product (MVP) to validate the concept',
+        'Gather user feedback early and iterate based on real usage',
+        'Plan for scalability and maintainability from the beginning',
+      ],
+      tags: ['project', 'planning', 'development', 'mvp', 'strategy'],
+      createdAt: new Date().toISOString(),
+    };
+  }
+
   // Special handling for the demo sunrise hiking challenge phrase
   if (normalized.includes('sunrise') && normalized.includes('hiking')) {
     return {

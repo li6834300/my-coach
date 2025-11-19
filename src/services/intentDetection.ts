@@ -1,7 +1,7 @@
 import { DetectedIntent, IntentType } from '../types';
 
 // Keywords for intent detection
-const WAKE_PHRASE = 'hey coach';
+const WAKE_PHRASE = 'hey buddy';
 
 const GUIDE_KEYWORDS = [
   'nearby',
@@ -112,6 +112,7 @@ export const detectIntent = (transcript: string): DetectedIntent => {
  * Get demo sample commands for testing
  */
 export const DEMO_COMMANDS = {
-  guide: "Hey Coach, find a nice viewpoint nearby.",
-  buddy: "Hey Coach, I have an idea for a monthly sunrise hiking challenge where participants do one hike per month and track their progress.",
+  guide: "Hey Buddy, find a nice viewpoint nearby.",
+  buddy: "Hey Buddy, I have an idea for a monthly sunrise hiking challenge where participants do one hike per month and track their progress.",
+  project: "Hey Buddy, I have an idea for my next project",
 };

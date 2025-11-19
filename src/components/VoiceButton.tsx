@@ -100,7 +100,13 @@ export const VoiceButton: React.FC<VoiceButtonProps> = ({
             onClick={() => handleDemoCommand(DEMO_COMMANDS.buddy)}
             className="w-full px-4 py-3 bg-purple-100 text-purple-800 rounded-lg hover:bg-purple-200 transition-colors text-sm"
           >
-            💡 Try Buddy Demo
+            💡 Try Buddy Demo (Hiking)
+          </button>
+          <button
+            onClick={() => handleDemoCommand(DEMO_COMMANDS.project)}
+            className="w-full px-4 py-3 bg-blue-100 text-blue-800 rounded-lg hover:bg-blue-200 transition-colors text-sm"
+          >
+            🚀 Try Buddy Demo (Project)
           </button>
         </div>
 
@@ -152,7 +158,7 @@ export const VoiceButton: React.FC<VoiceButtonProps> = ({
         ) : (
           <div className="flex flex-col items-center gap-2">
             <div className="text-xl font-semibold text-gray-800">
-              Hey Coach
+              Hey Buddy
             </div>
             <div className="text-sm text-gray-500">
               Tap to speak
